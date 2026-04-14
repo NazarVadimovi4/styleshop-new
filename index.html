@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>StyleShop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>StyleShop</h1>
+
+<nav>
+
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="delivery.html">Доставка</a>
+<a href="about.html">О нас</a>
+<a href="contact.html">Контакты</a>
+<a href="cart.html">🛒 Корзина (<span id="cart-count">0</span>)</a>
+
+</nav>
+
+<input type="text" id="search" placeholder="Поиск товара...">
+
+</header>
+<section class="hero">
+
+<h2>Новая коллекция одежды</h2>
+
+<p>Стильная одежда для каждого дня</p>
+
+<a href="catalog.html"><button>Перейти в каталог</button></a>
+
+</section> 
+<section class="categories">
+
+<h2 class="title">Категории</h2>
+
+<div class="category-grid">
+
+<div class="category" onclick="filterCategory('tshirts')">Футболки</div>
+<div class="category" onclick="filterCategory('jackets')">Куртки</div>
+<div class="category" onclick="filterCategory('jeans')">Джинсы</div>
+<div class="category" onclick="filterCategory('shoes')">Кроссовки</div>
+
+</div>
+
+</section>
+<h2 class="title">Популярные товары</h2>
+
+<div class="products">
+
+<a href="product.html?name=Черная худи&price=3990&img=https://a.lmcdn.ru/product/M/P/MP002XW0FM1W_20467407_1_v1_2x.jpg&desc=Теплая+черная+худи+с+карманом+кенгуру">
+<div class="product">
+<img src="https://a.lmcdn.ru/product/M/P/MP002XW0FM1W_20467407_1_v1_2x.jpg">
+<h3>Черная худи</h3>
+<p>3990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Джинсовая куртка&price=4990&img=https://img.joomcdn.net/0527978cfb23ecc60f096695918b562c91be1fd7_original.jpeg&desc=Классическая+джинсовая+куртка+универсальная+для+всех">
+<div class="product">
+<img src="https://img.joomcdn.net/0527978cfb23ecc60f096695918b562c91be1fd7_original.jpeg">
+<h3>Джинсовая куртка</h3>
+<p>4990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Зимняя куртка&price=8990&img=https://img.joomcdn.net/bf174b69f5ebed367f2cd8487eb2af126c96d313_original.jpeg&desc=Теплая+зимняя+куртка+для+морозной+погоды">
+<div class="product">
+<img src="https://img.joomcdn.net/bf174b69f5ebed367f2cd8487eb2af126c96d313_original.jpeg">
+<h3>Зимняя куртка</h3>
+<p>8990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Белые кроссовки&price=5990&img=https://basket-12.wbbasket.ru/vol1875/part187583/187583833/images/big/1.webp&desc=Стильные+белые+кроссовки+для+каждого+дня">
+<div class="product">
+<img src="https://basket-12.wbbasket.ru/vol1875/part187583/187583833/images/big/1.webp">
+<h3>Белые кроссовки</h3>
+<p>5990 ₽</p>
+</div>
+</a>
+
+</div>
+<section class="advantages">
+
+<h2 class="title">Почему выбирают нас</h2>
+
+<div class="adv-grid">
+
+<div>
+<h3>🚚 Быстрая доставка</h3>
+<p>Доставка по всей стране</p>
+</div>
+
+<div>
+<h3>💳 Удобная оплата</h3>
+<p>Оплата картой или при получении</p>
+</div>
+
+<div>
+<h3>⭐ Качественные товары</h3>
+<p>Только проверенные бренды</p>
+</div>
+
+</div>
+
+</section>
+<section class="subscribe">
+
+<h2>Подпишитесь на новости</h2>
+
+<p>Получайте информацию о новых товарах и скидках</p>
+
+<input placeholder="Ваш email">
+
+<button>Подписаться</button>
+
+</section>
+<footer>
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>StyleShop</h3>
+      <p>Интернет-магазин стильной одежды. Большой выбор одежды, обуви и аксессуаров.</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Покупателям</h3>
+      <a href="catalog.html">Каталог</a>
+      <a href="delivery.html">Доставка и оплата</a>
+      <a href="about.html">О нас</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Поддержка</h3>
+      <a href="contact.html">Контакты</a>
+      <a href="#">Возврат товара</a>
+      <a href="#">Помощь</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Контакты</h3>
+      <p>Email: kuhanenkoAS11@gmail.com</p>
+      <p>Телефон: +7 902 914-14-16</p>
+      <p>Адрес: Красноярск</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 StyleShop. Все права защищены.</p>
+  </div>
+
+  <div class="social">
+    <a href="#" target="_blank">Telegram</a> |
+    <a href="#" target="_blank">VK</a>
+  </div>
+
+</footer>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+.products .product {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

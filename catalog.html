@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Каталог</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>StyleShop</h1>
+
+<nav>
+
+<a href="index.html">Главная</a>
+<a href="catalog.html">Каталог</a>
+<a href="delivery.html">Доставка</a>
+<a href="about.html">О нас</a>
+<a href="contact.html">Контакты</a>
+<a href="cart.html">🛒 Корзина (<span id="cart-count">0</span>)</a>
+
+</nav>
+
+<input type="text" id="search" placeholder="Поиск товара...">
+
+</header>
+
+<h2 class="title">Каталог</h2>
+<div style="text-align:center;margin-bottom:20px;">
+
+<select id="sort">
+
+<option value="default">Сортировка</option>
+<option value="cheap">Сначала дешевле</option>
+<option value="expensive">Сначала дороже</option>
+
+</select>
+<div style="text-align:center;margin-bottom:20px;">
+
+<input type="number" id="minPrice" placeholder="Цена от">
+
+<input type="number" id="maxPrice" placeholder="Цена до">
+
+<button onclick="filterPrice()">Фильтр</button>
+
+</div>
+</div>
+<div class="products">
+
+<!-- 12 товаров -->
+<a href="product.html?name=Футболка Oversize&price=2990&img=https://basket-11.wbbasket.ru/vol1615/part161565/161565704/images/big/1.webp&desc=Удобная+футболка+oversize+для+повседневной+носки">
+<div class="product">
+<img src="https://basket-11.wbbasket.ru/vol1615/part161565/161565704/images/big/1.webp">
+<h3>Футболка Oversize</h3>
+<p>2990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Черная худи&price=3990&img=https://a.lmcdn.ru/product/M/P/MP002XW0FM1W_20467407_1_v1_2x.jpg&desc=Теплая+черная+худи+с+карманом+кенгуру">
+<div class="product">
+<img src="https://a.lmcdn.ru/product/M/P/MP002XW0FM1W_20467407_1_v1_2x.jpg">
+<h3>Черная худи</h3>
+<p>3990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Джинсовая куртка&price=4990&img=https://img.joomcdn.net/0527978cfb23ecc60f096695918b562c91be1fd7_original.jpeg&desc=Классическая+джинсовая+куртка+универсальная+для+всех">
+<div class="product">
+<img src="https://img.joomcdn.net/0527978cfb23ecc60f096695918b562c91be1fd7_original.jpeg">
+<h3>Джинсовая куртка</h3>
+<p>4990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Белые кроссовки&price=5990&img=https://basket-12.wbbasket.ru/vol1875/part187583/187583833/images/big/1.webp&desc=Стильные+белые+кроссовки+для+каждого+дня">
+<div class="product">
+<img src="https://basket-12.wbbasket.ru/vol1875/part187583/187583833/images/big/1.webp">
+<h3>Белые кроссовки</h3>
+<p>5990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Красная футболка&price=2490&img=https://ir.ozone.ru/s3/multimedia-l/c1000/6892052169.jpg&desc=Яркая+красная+футболка+из+хлопка,+идеально+для+летних+дней">
+<div class="product">
+<img src="https://ir.ozone.ru/s3/multimedia-l/c1000/6892052169.jpg">
+<h3>Красная футболка</h3>
+<p>2490 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Синяя куртка&price=7990&img=https://cdn.sportmaster.ru/upload/mdm/media_content/resize/4de/1200_630_f312/49502470299.jpg&desc=Легкая+синяя+куртка+с+капюшоном+для+осени">
+<div class="product">
+<img src="https://cdn.sportmaster.ru/upload/mdm/media_content/resize/4de/1200_630_f312/49502470299.jpg">
+<h3>Синяя куртка</h3>
+<p>7990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Черная футболка&price=1990&img=https://storage-cdn10.gloria-jeans.ru/pictures/Cernaa-bazovaa-futbolka-comfort_BKT007276-2_01_1200Wx1200H.webp?q=155078&desc=Классическая+черная+футболка+для+каждого дня">
+<div class="product">
+<img src="https://storage-cdn10.gloria-jeans.ru/pictures/Cernaa-bazovaa-futbolka-comfort_BKT007276-2_01_1200Wx1200H.webp?q=155078">
+<h3>Черная футболка</h3>
+<p>1990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Белая рубашка&price=3490&img=https://cdn1.ozone.ru/s3/multimedia-u/6826938186.jpg&desc=Элегантная+белая+рубашка+для+офиса">
+<div class="product">
+<img src="https://cdn1.ozone.ru/s3/multimedia-u/6826938186.jpg">
+<h3>Белая рубашка</h3>
+<p>3490 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Спортивные штаны&price=2790&img=https://cdn1.ozone.ru/s3/multimedia-r/6600981051.jpg&desc=Удобные+спортивные+штаны+для+тренировок">
+<div class="product">
+<img src="https://cdn1.ozone.ru/s3/multimedia-r/6600981051.jpg">
+<h3>Спортивные штаны</h3>
+<p>2790 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Зимняя куртка&price=8990&img=https://basket-04.wbbasket.ru/vol436/part43624/43624889/images/big/1.webp&desc=Теплая+зимняя+куртка+для+морозной+погоды">
+<div class="product">
+<img src="https://basket-04.wbbasket.ru/vol436/part43624/43624889/images/big/1.webp">
+<h3>Зимняя куртка</h3>
+<p>8990 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Кроссовки Nike&price=7490&img=https://outmaxshop.ru/components/com_jshopping/files/img_products/31087/nike-air-jordan-1-low-31087-1.jpg&desc=Стильные+кроссовки+Nike+для+спорта+и+каждого дня">
+<div class="product">
+<img src="https://outmaxshop.ru/components/com_jshopping/files/img_products/31087/nike-air-jordan-1-low-31087-1.jpg">
+<h3>Кроссовки Nike</h3>
+<p>7490 ₽</p>
+</div>
+</a>
+
+<a href="product.html?name=Джинсы Slim&price=4590&img=https://basket-05.wbbasket.ru/vol761/part76120/76120444/images/big/1.webp&desc=Классические+джинсы+Slim+для+повседневной+носки">
+<div class="product">
+<img src="https://basket-05.wbbasket.ru/vol761/part76120/76120444/images/big/1.webp">
+<h3>Джинсы Slim</h3>
+<p>4590 ₽</p>
+</div>
+</a>
+
+</div>
+
+<footer>
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>StyleShop</h3>
+      <p>Интернет-магазин стильной одежды. Большой выбор одежды, обуви и аксессуаров.</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Покупателям</h3>
+      <a href="catalog.html">Каталог</a>
+      <a href="delivery.html">Доставка и оплата</a>
+      <a href="about.html">О нас</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Поддержка</h3>
+      <a href="contact.html">Контакты</a>
+      <a href="#">Возврат товара</a>
+      <a href="#">Помощь</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Контакты</h3>
+      <p>Email: kuhanenkoAS11@gmail.com</p>
+      <p>Телефон: +7 902 914-14-16</p>
+      <p>Адрес: Красноярск</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 StyleShop. Все права защищены.</p>
+  </div>
+
+  <div class="social">
+    <a href="#" target="_blank">Telegram</a> |
+    <a href="#" target="_blank">VK</a>
+  </div>
+
+</footer>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+.products .product {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
